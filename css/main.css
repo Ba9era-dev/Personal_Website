@@ -10,8 +10,8 @@
   --surface: #111111;
   --text: #f5f5f5;
   --accent: #ffc400;
-  --hover: #dfab00;
-  --transition: 0.4s;
+  --hover: #ffcf32;
+  --transition: color 0.5s ease;
 }
 /*   font-family: "Handlee", cursive;
  */
@@ -66,3 +66,96 @@ a {
 }
 
 /* Global reset section end */
+/* Header Styling */
+.site_header {
+  padding: 20px 0px;
+  box-shadow: 0px 0px 10px var(--surface);
+  position: relative;
+}
+.site_header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.site_header .logo {
+  color: var(--accent);
+  transition: var(--transition);
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+.site_header .logo:hover {
+  color: var(--hover);
+}
+.site_header .toggle_menu {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0px 0px 2px var(--hover);
+  border-radius: 4px;
+}
+
+.site_nav ul {
+  position: absolute;
+  left: 0px;
+  padding: 0px 20px;
+  width: 100%;
+  top: 100px;
+  border-bottom: 1px solid var(--hover);
+}
+.site_nav ul li {
+  margin: 8px 0px;
+}
+.site_nav ul li a {
+  transition: var(--transition);
+  font-size: 1.1rem;
+  position: relative;
+}
+.site_nav ul li a::before {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  top: 50%;
+  right: -20px;
+  opacity: .1;
+  transform: translate(0, -50%);
+  background: var(--accent);
+  transition: opacity 0.5s ease;
+  box-shadow: 0px 0px 10px var(--accent);
+}
+.site_nav ul li a.active::before {
+  opacity: 1;
+}
+.site_nav ul li a:hover::before {
+  opacity: 1;
+}
+
+.site_nav ul li a.active {
+  color: var(--accent);
+}
+.site_nav ul li a:hover {
+  color: var(--hover);
+}
+@media (min-width: 767px) {
+  .site_nav ul li {
+    display: inline-block;
+    margin: 0px 12px;
+  }
+  .site_nav ul li a::before {
+    left: 50%;
+    bottom: 0px;
+    transform: translate(-50%, 14px);
+  }
+  .site_nav .toggle_menu {
+    display: none;
+  }
+  .site_nav ul {
+    display: block;
+    position: static;
+    border: none;
+  }
+}
+/* Header Styling */
