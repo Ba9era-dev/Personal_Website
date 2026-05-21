@@ -25,8 +25,15 @@ A clean, minimal, and responsive portfolio website showcasing front-end developm
 
 - HTML5 - Semantic markup
 - CSS3 - Modern responsive design with CSS variables
+- JavaScript - Interactive features (5%)
 - SVG Icons - Lightweight icon files
 - Mobile-first approach
+
+### Language Composition
+
+- **CSS** - 65% (Styling and responsive design)
+- **HTML** - 30% (Semantic markup structure)
+- **JavaScript** - 5% (Interactivity)
 
 ## 🎨 Design Features
 
